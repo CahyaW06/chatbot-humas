@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+mysql-connector-python
+faiss-cpu
+numpy
+torch
+transformers
